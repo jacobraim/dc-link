@@ -3223,4 +3223,253 @@ const DC_LINK_PUZZLES = {
     }
   ]
 },
+  '2026-12-02': {
+  number: 62,
+  groups: [
+    {
+      id: 'green',
+      label: 'Parks in Northwest DC',
+      color: 'green',
+      items: [
+        'FRANKLIN',
+        'MONTROSE',
+        'MERIDIAN HILL',
+        'STEAD'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Animal enclosures',
+      color: 'yellow',
+      items: [
+        'PIGPEN',
+        'COOP',
+        'HUTCH',
+        'AVIARY'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Music festivals',
+      color: 'blue',
+      items: [
+        'WOODSTOCK',
+        'COACHELLA',
+        'BONNAROO',
+        'LOLLAPALOOZA'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Chocolate-covered candies',
+      color: 'purple',
+      items: [
+        'PEPPERMINT PATTY',
+        'RAISINETS',
+        'MILK DUDS',
+        'JUNIOR MINTS'
+      ]
+    }
+  ]
+},
+
+'2026-12-03': {
+  number: 63,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC restaurants by José Andrés',
+      color: 'green',
+      items: [
+        'JALEO',
+        'ZAYTINYA',
+        'CHINA CHILCANO',
+        'MINIBAR'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Ballroom dances',
+      color: 'yellow',
+      items: [
+        'TANGO',
+        'WALTZ',
+        'FOXTROT',
+        'RUMBA'
+      ]
+    },
+    {
+      id: 'blue',
+      label: '___ Bar',
+      color: 'blue',
+      items: [
+        'SALAD',
+        'DIVE',
+        'CANDY',
+        'TIKI'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'A small piece of something',
+      color: 'purple',
+      items: [
+        'MORSEL',
+        'CRUMB',
+        'SHRED',
+        'SLIVER'
+      ]
+    }
+  ]
+},
+
+'2026-12-04': {
+  number: 64,
+  groups: [
+    {
+      id: 'green',
+      label: 'Former Washington pro sports team names',
+      color: 'green',
+      items: [
+        'BULLETS',
+        'SENATORS',
+        'DIPLOMATS',
+        'FREEDOM'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: '___light',
+      color: 'yellow',
+      items: [
+        'GAS',
+        'CANDLE',
+        'DAY',
+        'LIME'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Things you can cast',
+      color: 'blue',
+      items: [
+        'SPELL',
+        'VOTE',
+        'SHADOW',
+        'NET'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ Speech',
+      color: 'purple',
+      items: [
+        'MAIDEN',
+        'KEYNOTE',
+        'STUMP',
+        'ACCEPTANCE'
+      ]
+    }
+  ]
+},
+
+'2026-12-07': {
+  number: 65,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC performing arts venues',
+      color: 'green',
+      items: [
+        'GALA',
+        'WARNER',
+        'NATIONAL',
+        'LISNER'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Volcanoes',
+      color: 'yellow',
+      items: [
+        'FUJI',
+        'VESUVIUS',
+        'KILIMANJARO',
+        'KRAKATOA'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Classic cocktails',
+      color: 'blue',
+      items: [
+        'PINK LADY',
+        'GIMLET',
+        'SIDECAR',
+        'MANHATTAN'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'US state nicknames before “State”',
+      color: 'purple',
+      items: [
+        'EMPIRE',
+        'GARDEN',
+        'SUNSHINE',
+        'LONE STAR'
+      ]
+    }
+  ]
+},
+
+'2026-12-08': {
+  number: 66,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC-area shopping malls',
+      color: 'green',
+      items: [
+        'MONTGOMERY',
+        'SPRINGFIELD',
+        'TYSONS CORNER',
+        'FAIR OAKS'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Parts of a car',
+      color: 'yellow',
+      items: [
+        'BUMPER',
+        'FENDER',
+        'HOOD',
+        'TRUNK'
+      ]
+    },
+    {
+      id: 'blue',
+      label: '___ Sale',
+      color: 'blue',
+      items: [
+        'GARAGE',
+        'CLEARANCE',
+        'ESTATE',
+        'BAKE'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Window ___',
+      color: 'purple',
+      items: [
+        'SHOPPING',
+        'DRESSING',
+        'SILL',
+        'PANE'
+      ]
+    }
+  ]
+},
 };
