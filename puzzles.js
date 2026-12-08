@@ -3472,4 +3472,253 @@ const DC_LINK_PUZZLES = {
     }
   ]
 },
+  '2026-12-09': {
+  number: 67,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC restaurants',
+      color: 'green',
+      items: [
+        'OPAL',
+        'MAKETTO',
+        'RANIA',
+        'CHIKO'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Shades of green',
+      color: 'yellow',
+      items: [
+        'JADE',
+        'MINT',
+        'OLIVE',
+        'SAGE'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Programming languages',
+      color: 'blue',
+      items: [
+        'RUBY',
+        'PYTHON',
+        'SWIFT',
+        'RUST'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ Jam',
+      color: 'purple',
+      items: [
+        'PEARL',
+        'TRAFFIC',
+        'SPACE',
+        'NBA'
+      ]
+    }
+  ]
+},
+
+'2026-12-10': {
+  number: 68,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC-area ice skating destinations',
+      color: 'green',
+      items: [
+        'CABIN JOHN',
+        'WHEATON',
+        'CANAL PARK',
+        'SCULPTURE GARDEN'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Complain',
+      color: 'yellow',
+      items: [
+        'GRUMBLE',
+        'GRIPE',
+        'MOAN',
+        'KVETCH'
+      ]
+    },
+    {
+      id: 'blue',
+      label: '___ Blade',
+      color: 'blue',
+      items: [
+        'RAZOR',
+        'ROTOR',
+        'SHOULDER',
+        'FAN'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Things with lids',
+      color: 'purple',
+      items: [
+        'JAR',
+        'CASKET',
+        'COOLER',
+        'LAPTOP'
+      ]
+    }
+  ]
+},
+
+'2026-12-11': {
+  number: 69,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC-area theater companies',
+      color: 'green',
+      items: [
+        'SIGNATURE',
+        'ROUND HOUSE',
+        'OLNEY',
+        'WOOLY MAMMOTH'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Move stealthily',
+      color: 'yellow',
+      items: [
+        'SNEAK',
+        'CREEP',
+        'SLINK',
+        'TIPTOE'
+      ]
+    },
+    {
+      id: 'blue',
+      label: '___print',
+      color: 'blue',
+      items: [
+        'FINGER',
+        'FOOT',
+        'PAW',
+        'SCREEN'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ Act',
+      color: 'purple',
+      items: [
+        'CLASS',
+        'BALANCING',
+        'VANISHING',
+        'OPENING'
+      ]
+    }
+  ]
+},
+
+'2026-12-14': {
+  number: 70,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC public high schools',
+      color: 'green',
+      items: [
+        'ROOSEVELT',
+        'WOODSON',
+        'PHELPS',
+        'BARD'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Make a hole in',
+      color: 'yellow',
+      items: [
+        'PIERCE',
+        'PUNCTURE',
+        'PERFORATE',
+        'BORE'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Wisconsin cities',
+      color: 'blue',
+      items: [
+        'MADISON',
+        'MILWAUKEE',
+        'GREEN BAY',
+        'OSHKOSH'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ League',
+      color: 'purple',
+      items: [
+        'BUSH',
+        'LITTLE',
+        'PREMIER',
+        'FANTASY'
+      ]
+    }
+  ]
+},
+
+'2026-12-15': {
+  number: 71,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC landmarks pictured on the backs of US bills',
+      color: 'green',
+      items: [
+        'LINCOLN MEMORIAL',
+        'TREASURY BUILDING',
+        'WHITE HOUSE',
+        'US CAPITOL'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Terms of endearment',
+      color: 'yellow',
+      items: [
+        'HONEY',
+        'SWEETHEART',
+        'DARLING',
+        'BABE'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Things you can draw',
+      color: 'blue',
+      items: [
+        'BATH',
+        'CURTAINS',
+        'LOTS',
+        'BREATH'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ Money',
+      color: 'purple',
+      items: [
+        'POCKET',
+        'HUSH',
+        'FUNNY',
+        'MAD'
+      ]
+    }
+  ]
+},
 };
