@@ -3721,4 +3721,253 @@ const DC_LINK_PUZZLES = {
     }
   ]
 },
+  '2026-12-16': {
+  number: 72,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC cocktail bars',
+      color: 'green',
+      items: [
+        'JACK ROSE',
+        'QUILL',
+        'SILVER LYAN',
+        'DEATH & CO'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Magazines',
+      color: 'yellow',
+      items: [
+        'COSMOPOLITAN',
+        'VOGUE',
+        'TIME',
+        'GLAMOUR'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Hand tools',
+      color: 'blue',
+      items: [
+        'SCREWDRIVER',
+        'WRENCH',
+        'PLIERS',
+        'MALLET'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Types of storms',
+      color: 'purple',
+      items: [
+        'HURRICANE',
+        'BLIZZARD',
+        'TORNADO',
+        'DUST STORM'
+      ]
+    }
+  ]
+},
+
+'2026-12-17': {
+  number: 73,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC hotels',
+      color: 'green',
+      items: [
+        'HIVE',
+        'MOXY',
+        'EATON',
+        'VICEROY'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Things you can check',
+      color: 'yellow',
+      items: [
+        'LUGGAGE',
+        'PULSE',
+        'BOX',
+        'BALANCE'
+      ]
+    },
+    {
+      id: 'blue',
+      label: '___ Room',
+      color: 'blue',
+      items: [
+        'ELBOW',
+        'WIGGLE',
+        'CHAT',
+        'SHOW'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ Queen',
+      color: 'purple',
+      items: [
+        'DRAG',
+        'PROM',
+        'DRAMA',
+        'DAIRY'
+      ]
+    }
+  ]
+},
+
+'2026-12-18': {
+  number: 74,
+  groups: [
+    {
+      id: 'green',
+      label: '2019 Nationals World Series champions',
+      color: 'green',
+      items: [
+        'SOTO',
+        'SCHERZER',
+        'STRASBURG',
+        'RENDON'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Ways to prepare eggs',
+      color: 'yellow',
+      items: [
+        'SCRAMBLED',
+        'POACHED',
+        'FRIED',
+        'DEVILED'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Things you can steal',
+      color: 'blue',
+      items: [
+        'BASE',
+        'IDENTITY',
+        'KISS',
+        'GLANCE'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ball',
+      color: 'purple',
+      items: [
+        'CURVE',
+        'SNOW',
+        'MEAT',
+        'DISCO'
+      ]
+    }
+  ]
+},
+
+'2026-12-21': {
+  number: 75,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC-area places named “___ Circle”',
+      color: 'green',
+      items: [
+        'COLUMBUS',
+        'WARD',
+        'WESTMORELAND',
+        'CHEVY CHASE'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Agreement',
+      color: 'yellow',
+      items: [
+        'ACCORD',
+        'CONCORD',
+        'CONSENSUS',
+        'UNANIMITY'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Famous paintings',
+      color: 'blue',
+      items: [
+        'OLYMPIA',
+        'GUERNICA',
+        'NIGHTHAWKS',
+        'AMERICAN GOTHIC'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Women in Shakespeare plays',
+      color: 'purple',
+      items: [
+        'HELENA',
+        'OPHELIA',
+        'PORTIA',
+        'VIOLA'
+      ]
+    }
+  ]
+},
+
+'2026-12-22': {
+  number: 76,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC holiday attractions',
+      color: 'green',
+      items: [
+        'ZOOLIGHTS',
+        'NATIONAL CHRISTMAS TREE',
+        'DOWNTOWN HOLIDAY MARKET',
+        "SEASON'S GREENINGS"
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Clothing items that are also verbs',
+      color: 'yellow',
+      items: [
+        'DRESS',
+        'TIE',
+        'COAT',
+        'VEST'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Things you can wrap',
+      color: 'blue',
+      items: [
+        'PRESENT',
+        'BURRITO',
+        'ANKLE',
+        'FILM'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___bell',
+      color: 'purple',
+      items: [
+        'DOOR',
+        'SLEIGH',
+        'DUMB',
+        'COW'
+      ]
+    }
+  ]
+},
 };
