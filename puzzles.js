@@ -3970,4 +3970,253 @@ const DC_LINK_PUZZLES = {
     }
   ]
 },
+  '2026-12-23': {
+  number: 77,
+  groups: [
+    {
+      id: 'green',
+      label: 'Restaurants inside DC hotels',
+      color: 'green',
+      items: [
+        'JUNIPER',
+        'PEMBROKE',
+        'BLUE DUCK TAVERN',
+        'BOURBON STEAK'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Remnants of a fire',
+      color: 'yellow',
+      items: [
+        'ASH',
+        'SOOT',
+        'CINDER',
+        'EMBER'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Parts of the hand',
+      color: 'blue',
+      items: [
+        'PALM',
+        'KNUCKLE',
+        'PINKY',
+        'CUTICLE'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ Up (improve appearance)',
+      color: 'purple',
+      items: [
+        'SPRUCE',
+        'FRESHEN',
+        'SMARTEN',
+        'GUSSY'
+      ]
+    }
+  ]
+},
+
+'2026-12-24': {
+  number: 78,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC museums',
+      color: 'green',
+      items: [
+        'PLANET WORD',
+        'KREEGER',
+        'BUILDING',
+        'POSTAL'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Things you can fold',
+      color: 'yellow',
+      items: [
+        'CHAIR',
+        'NAPKIN',
+        'LAUNDRY',
+        'POKER HAND'
+      ]
+    },
+    {
+      id: 'blue',
+      label: '___proof',
+      color: 'blue',
+      items: [
+        'WATER',
+        'SOUND',
+        'FOOL',
+        'BULLET'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Ways to laugh',
+      color: 'purple',
+      items: [
+        'CHUCKLE',
+        'GIGGLE',
+        'CACKLE',
+        'SNICKER'
+      ]
+    }
+  ]
+},
+
+'2026-12-25': {
+  number: 79,
+  groups: [
+    {
+      id: 'green',
+      label: 'Christmas movies',
+      color: 'green',
+      items: [
+        'ELF',
+        'HOME ALONE',
+        'THE HOLIDAY',
+        'SCROOGED'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Things you hang at Christmas',
+      color: 'yellow',
+      items: [
+        'STOCKING',
+        'WREATH',
+        'ORNAMENT',
+        'MISTLETOE'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'DC bakeries',
+      color: 'blue',
+      items: [
+        'PLUMA',
+        "NINO'S",
+        'UN JE NE SAIS QUOI',
+        'FRESH BAGUETTE'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Parts of a fireplace',
+      color: 'purple',
+      items: [
+        'HEARTH',
+        'MANTEL',
+        'FLUE',
+        'GRATE'
+      ]
+    }
+  ]
+},
+
+'2026-12-28': {
+  number: 80,
+  groups: [
+    {
+      id: 'green',
+      label: 'Bars on H Street NE',
+      color: 'green',
+      items: [
+        'PUG',
+        'QUEEN VIC',
+        "LITTLE MISS WHISKEY'S",
+        'COPYCAT'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'A piece of advice',
+      color: 'yellow',
+      items: [
+        'POINTER',
+        'TIP',
+        'HINT',
+        'SUGGESTION'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Combat sport athletes',
+      color: 'blue',
+      items: [
+        'BOXER',
+        'WRESTLER',
+        'FENCER',
+        'JUDOKA'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Volleyball positions',
+      color: 'purple',
+      items: [
+        'SETTER',
+        'LIBERO',
+        'OUTSIDE HITTER',
+        'MIDDLE BLOCKER'
+      ]
+    }
+  ]
+},
+
+'2026-12-29': {
+  number: 81,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC coffee shops',
+      color: 'green',
+      items: [
+        'EMISSARY',
+        'THE COUPE',
+        'TATTE',
+        'LOST SOCK'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: '___ Bean',
+      color: 'yellow',
+      items: [
+        'VANILLA',
+        'SOY',
+        'MUNG',
+        'KIDNEY'
+      ]
+    },
+    {
+      id: 'blue',
+      label: '___ Press',
+      color: 'blue',
+      items: [
+        'BENCH',
+        'FRENCH',
+        'PRINTING',
+        'HYDRAULIC'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Give in',
+      color: 'purple',
+      items: [
+        'YIELD',
+        'SURRENDER',
+        'CONCEDE',
+        'CAPITULATE'
+      ]
+    }
+  ]
+},
 };
