@@ -4219,4 +4219,253 @@ const DC_LINK_PUZZLES = {
     }
   ]
 },
+  '2026-12-30': {
+  number: 82,
+  groups: [
+    {
+      id: 'green',
+      label: 'Metro stations in Virginia',
+      color: 'green',
+      items: [
+        'HUNTINGTON',
+        'BALLSTON',
+        'ROSSLYN',
+        'DUNN LORING'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Go after',
+      color: 'yellow',
+      items: [
+        'CHASE',
+        'PURSUE',
+        'FOLLOW',
+        'TRACK'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Geographical areas',
+      color: 'blue',
+      items: [
+        'REGIONS',
+        'DISTRICTS',
+        'ZONES',
+        'TERRITORIES'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'A friend or supporter',
+      color: 'purple',
+      items: [
+        'ALLY',
+        'PARTNER',
+        'CONFIDANT',
+        'COMPANION'
+      ]
+    }
+  ]
+},
+
+'2026-12-31': {
+  number: 83,
+  groups: [
+    {
+      id: 'green',
+      label: 'Former Washington NFL quarterbacks',
+      color: 'green',
+      items: [
+        'THEISMANN',
+        'JURGENSEN',
+        'RYPIEN',
+        'KILMER'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: '___ Bowl',
+      color: 'yellow',
+      items: [
+        'CEREAL',
+        'DUST',
+        'PUNCH',
+        'MIXING'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Things you can inflate',
+      color: 'blue',
+      items: [
+        'TIRE',
+        'EGO',
+        'PRICE',
+        'AIR MATTRESS'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Things you can pitch',
+      color: 'purple',
+      items: [
+        'TENT',
+        'IDEA',
+        'BASEBALL',
+        'FIT'
+      ]
+    }
+  ]
+},
+
+'2027-01-01': {
+  number: 84,
+  groups: [
+    {
+      id: 'green',
+      label: "New Year's Eve staples",
+      color: 'green',
+      items: [
+        'COUNTDOWN',
+        'CONFETTI',
+        'TOAST',
+        'NOISEMAKER'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'DC brunch spots',
+      color: 'yellow',
+      items: [
+        'FOUNDING FARMERS',
+        "TED'S BULLETIN",
+        'BUSBOYS AND POETS',
+        'UNCONVENTIONAL DINER'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Periods of time longer than a year',
+      color: 'blue',
+      items: [
+        'DECADE',
+        'CENTURY',
+        'MILLENNIUM',
+        'EON'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ Year',
+      color: 'purple',
+      items: [
+        'LEAP',
+        'GAP',
+        'FISCAL',
+        'LIGHT'
+      ]
+    }
+  ]
+},
+
+'2027-01-04': {
+  number: 85,
+  groups: [
+    {
+      id: 'green',
+      label: 'Maryland counties',
+      color: 'green',
+      items: [
+        'CHARLES',
+        'CALVERT',
+        'ANNE ARUNDEL',
+        "PRINCE GEORGE'S"
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'NBA MVPs by surname',
+      color: 'yellow',
+      items: [
+        'JAMES',
+        'DURANT',
+        'CURRY',
+        'HARDEN'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'First names of actors who played the Hulk or Banner',
+      color: 'blue',
+      items: [
+        'EDWARD',
+        'ERIC',
+        'MARK',
+        'LOU'
+      ]
+    },
+    {
+      id: 'purple',
+      label: 'Units used in electricity',
+      color: 'purple',
+      items: [
+        'HENRY',
+        'VOLT',
+        'AMPERE',
+        'OHM'
+      ]
+    }
+  ]
+},
+
+'2027-01-05': {
+  number: 86,
+  groups: [
+    {
+      id: 'green',
+      label: 'DC-area concert venues',
+      color: 'green',
+      items: [
+        'STRATHMORE',
+        "JAMMIN' JAVA",
+        'WOLF TRAP',
+        'BIRCHMERE'
+      ]
+    },
+    {
+      id: 'yellow',
+      label: 'Woodwind instruments',
+      color: 'yellow',
+      items: [
+        'OBOE',
+        'BASSOON',
+        'CLARINET',
+        'FLUTE'
+      ]
+    },
+    {
+      id: 'blue',
+      label: 'Things you can catch',
+      color: 'blue',
+      items: [
+        'COLD',
+        'BUS',
+        'BALL',
+        'THIEF'
+      ]
+    },
+    {
+      id: 'purple',
+      label: '___ Trap',
+      color: 'purple',
+      items: [
+        'BOOBY',
+        'MOUSE',
+        'TOURIST',
+        'SPEED'
+      ]
+    }
+  ]
+},
 };
